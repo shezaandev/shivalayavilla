@@ -1,0 +1,6 @@
+{
+  "name": "Shivalaya Villa Lonavala",
+  "description": "5 BHK Luxury Private Pool Villa in Lonavala for 12-16 Guests — Saffron & Charcoal Edition",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
